@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ujian Bahasa Indonesia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- LOGIN -->
+  <div id="login" class="card">
+    <h2 class="title">Login Ujian</h2>
+    <input id="nama" placeholder="Nama Siswa">
+    <input id="kelas" placeholder="Kelas">
+    <button class="btn" onclick="startInstruksi()">Login</button>
+  </div>
+
+  <!-- PETUNJUK -->
+  <div id="instruksi" class="card hidden">
+    <h3 class="title">Petunjuk Ujian</h3>
+    <ul>
+      <li>30 Soal pilihan ganda</li>
+      <li>15 detik per soal</li>
+      <li>Jika keluar aplikasi → ujian selesai</li>
+    </ul>
+    <button class="btn" onclick="startTest()">Mulai Tes</button>
+  </div>
+
+  <!-- SOAL -->
+  <div id="exam" class="card hidden">
+    <div class="top">
+      <span id="no"></span>
+      <span id="timer" class="timer">15</span>
+    </div>
+
+    <div id="soal" class="soal"></div>
+
+    <div id="pilihan"></div>
+
+    <button class="btn" onclick="next()">Berikutnya</button>
+  </div>
+
+  <!-- HASIL -->
+  <div id="hasil" class="card hidden">
+    <h2 class="title">Hasil Ujian</h2>
+    <p id="nilai"></p>
+    <button class="btn" onclick="location.reload()">Ulangi</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
